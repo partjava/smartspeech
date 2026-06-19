@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>智能语音识别与合成系统 | Smart Speech System</title>
+    <style>
+        :root {
+            --primary-color: #2563eb;
+            --secondary-color: #1e40af;
+            --accent-color: #3b82f6;
+            --bg-color: #0f172a;
+            --text-color: #f8fafc;
+            --card-bg: #1e293b;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+            padding: 100px 0;
+            text-align: center;
+            border-bottom: 1px solid #334155;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            background: linear-gradient(to right, #60a5fa, #a78bfa);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 800;
+        }
+
+        .subtitle {
+            font-size: 1.5rem;
+            color: #94a3b8;
+            max-width: 800px;
+            margin: 0 auto 40px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 32px;
+            background-color: var(--primary-color);
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 14px 0 rgba(37, 99, 235, 0.39);
+        }
+
+        .btn:hover {
+            background-color: var(--secondary-color);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px 0 rgba(37, 99, 235, 0.23);
+        }
+
+        section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 60px;
+            color: #e2e8f0;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            padding: 30px;
+            border-radius: 16px;
+            border: 1px solid #334155;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent-color);
+        }
+
+        .card h3 {
+            font-size: 1.5rem;
+            margin-top: 0;
+            color: #60a5fa;
+        }
+
+        .tech-stack {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .tech-badge {
+            background-color: #334155;
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-weight: 500;
+            color: #e2e8f0;
+            border: 1px solid #475569;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            color: #64748b;
+            border-top: 1px solid #334155;
+            margin-top: 40px;
+        }
+
+        .icon {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>智能语音识别与合成系统</h1>
+            <p class="subtitle">基于深度学习的高性能语音交互平台，集成 Whisper、Vosk 与 Edge-TTS 技术。</p>
+            <a href="http://localhost:8501" class="btn" target="_blank">启动应用 (需先运行命令)</a>
+        </div>
+    </header>
+
+    <section class="container">
+        <h2 class="section-title">核心功能</h2>
+        <div class="features-grid">
+            <div class="card">
+                <span class="icon">🎙️</span>
+                <h3>实时语音识别</h3>
+                <p>利用 Vosk 引擎实现毫秒级实时流式语音转文字，支持麦克风实时输入与显示。</p>
+            </div>
+            <div class="card">
+                <span class="icon">📝</span>
+                <h3>智能离线听写</h3>
+                <p>集成 OpenAI Whisper 模型，提供高精度的多语言离线音频文件转写服务。</p>
+            </div>
+            <div class="card">
+                <span class="icon">🗣️</span>
+                <h3>自然语音合成</h3>
+                <p>基于 Microsoft Edge-TTS，生成媲美真人的高质量语音，支持多种情感与角色。</p>
+            </div>
+            <div class="card">
+                <span class="icon">📊</span>
+                <h3>多维数据分析</h3>
+                <p>内置 NLP 分析、情感识别、关键词提取及音频可视化功能，深度挖掘音频价值。</p>
+            </div>
+        </div>
+    </section>
+
+    <section style="background-color: #162033;">
+        <div class="container">
+            <h2 class="section-title">技术栈</h2>
+            <div class="tech-stack">
+                <div class="tech-badge">Python 3.13</div>
+                <div class="tech-badge">Streamlit</div>
+                <div class="tech-badge">PyTorch (CUDA 12.8)</div>
+                <div class="tech-badge">OpenAI Whisper</div>
+                <div class="tech-badge">Vosk API</div>
+                <div class="tech-badge">Edge-TTS</div>
+                <div class="tech-badge">SnowNLP</div>
+                <div class="tech-badge">Librosa</div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Smart Speech System. Designed for Advanced AI Course.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

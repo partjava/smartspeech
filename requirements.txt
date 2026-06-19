@@ -1,0 +1,17 @@
+openai-whisper
+edge-tts
+streamlit
+pydub
+torch
+numpy
+watchdog
+sounddevice
+scipy
+pandas
+matplotlib
+librosa
+jieba
+wordcloud
+deep-translator
+snownlp
+vosk
